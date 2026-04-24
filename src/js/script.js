@@ -31,3 +31,12 @@ const desconto = 0.15;
 const precoFinal = precoProduto * (1 - desconto);
 console.log (precoFinal)
 console.log(`R$ ${precoFinal.toFixed(2)}`); //formata a quantidade de casas decimais
+
+//Métodos de array
+const produtos = [
+    {nome: "Teclado Mecânico", preco: 200, promocao: true},
+    {nome: "Mouse Gamer", preco: 300, promocao: false},
+    {nome: "Monitor", preco: 900, promocao: true},
+    {nome: "Pad Mouse", preco: 70, promocao: false},
+]
+console.log (produtos)
